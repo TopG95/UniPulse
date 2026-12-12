@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f6fa">
+  <meta name="unipulse-release" content="campus-memory-20261212">
+  <title>UniPulse · Пульс кампуса</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <a href="#main" class="skip">К содержанию</a>
+  <div class="shell">
+    <aside id="side" aria-label="Навигация"></aside>
+    <button id="scrim" class="scrim" aria-label="Закрыть меню" hidden></button>
+    <div class="workspace">
+      <header id="top"></header>
+      <main id="main" tabindex="-1">
+        <div id="content"></div>
+        <dialog id="memory-dialog" aria-labelledby="memory-title"></dialog>
+        <dialog id="cloud-dialog"></dialog>
+        <input id="cloud-file" type="file" accept=".csv,text/csv" hidden>
+      </main>
+    </div>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <dialog id="importer" aria-labelledby="import-title"></dialog>
+  <div class="toast" role="status" id="notice" hidden></div>
+  <noscript>Для анализа обращений включите JavaScript в браузере.</noscript>
+  <!-- DATA -->
+  <!-- SCRIPTS -->
+</body>
+</html>
